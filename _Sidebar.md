@@ -53,6 +53,6 @@
 
 ## Rule
 
-- [커밋 컨벤션](https://github.com/jz-project/ohnpol-v2-frontend/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [커밋 컨벤션](https://github.com/jz-project/ohnpol-v2-backend/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## ETC
