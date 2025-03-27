@@ -28,31 +28,30 @@
 - [3월 19일 수요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250319-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 22일 토요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250322-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 23일 일요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250323-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 25일 화요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250325-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 27일 목요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250327-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
 <details>
     <summary>🏃‍➡️ 주간 스프린트 회의</summary>  
     
-- Week1
-- Week2()
-- Week3()
-- Week4()
+- [Week1](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+- [Week1.5](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1.5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C)
 
 </details>
 
 <details>
     <summary>🏃‍➡️ 주간 스프린트 회고</summary>
 
-- [Week1]()
-- [Week2]()
-- Week3
-- Week4
+- [Week1](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+- [Week1.5](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1.5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C)
 
 </details>
 
-## Rule
+## Rules
 
-- [커밋 컨벤션](https://github.com/jz-project/ohnpol-v2-backend/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [코딩 컨벤션]()
+- [커밋 컨벤션](https://github.com/jz-project/ohnpol-v2-frontend/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## ETC
